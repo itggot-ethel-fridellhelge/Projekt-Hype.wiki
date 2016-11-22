@@ -1,1 +1,1 @@
-Welcome to the Projekt-Hype wiki!!!!!!!
+Welcome to the Projekt-Hype wiki.
